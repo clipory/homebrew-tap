@@ -1,6 +1,6 @@
 cask "clipory-beta" do
-  version "2.0.0-beta.9"
-  sha256 "7417fb1cbd377e41b1cf233d3bef3a86c6b32f973d003bfa70efe7ec3626bc87"
+  version "2.0.1-beta.1"
+  sha256 "f7321380d215d18bfb2eed64c290124a2d0f7b698c0b6de475c0a4153952fa43"
 
   url "https://dl.clipory.app/beta/Clipory-#{version}.dmg"
   name "Clipory (Beta)"
